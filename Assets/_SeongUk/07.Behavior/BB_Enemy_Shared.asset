@@ -1,0 +1,787 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4092707848843624528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c02bb70996b49eba31d0c206e28da24, type: 3}
+  m_Name: BB_Enemy_Shared
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.RuntimeBlackboardAsset
+  VersionTimestamp: 639167996242297615
+  AssetID:
+    m_Value0: 1509452577276543695
+    m_Value1: 3839991513294652489
+  m_Blackboard:
+    m_Variables:
+    - rid: 1996023872173376413
+    - rid: 1996023836465955788
+    - rid: 1996023841204732005
+    - rid: 1996023841204731926
+    - rid: 1996023841204732289
+    - rid: 1996023841204732089
+    - rid: 1996023841204732195
+    - rid: 1996023836465955353
+    - rid: 1996023836465955376
+    - rid: 1996023836465955423
+    - rid: 1996023836465955450
+    - rid: 1996023836465955479
+    - rid: 1996023980413944399
+    - rid: 1996023841545257787
+    - rid: 1996023887766749463
+    - rid: 1996023888053011399
+    - rid: 1996023841669776045
+    - rid: 1996023841684455487
+    - rid: 1996023888081322877
+    - rid: 1996023888091021364
+    - rid: 1996023888091808499
+    - rid: 1996023888095478245
+    - rid: 1996023888113041538
+    - rid: 1996023889156375444
+    - rid: 1996023889380246217
+    - rid: 1996023889410916515
+    - rid: 1996023889382605573
+    - rid: 1996023889385489268
+    - rid: 1996023889390206998
+    - rid: 1996023980330844546
+    - rid: 1996023980359156070
+    - rid: 1996023980364136669
+    - rid: 1996023980376195088
+    - rid: 1996023980378555363
+    - rid: 1996023980383011812
+    - rid: 1996023980395331618
+    - rid: 1996023980399001727
+  m_SharedBlackboardVariableGuids: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1996023836465955353
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 856849794746283808
+          m_Value1: 7869178004641430252
+        Name: Attack Range
+        m_Value: 0
+    - rid: 1996023836465955376
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 4424048360125356165
+          m_Value1: 18382300720217892396
+        Name: Detect Radius
+        m_Value: 0
+    - rid: 1996023836465955423
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1717500121459784381
+          m_Value1: 2472467737567483424
+        Name: Chase Speed
+        m_Value: 0
+    - rid: 1996023836465955450
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1040281546411233804
+          m_Value1: 1881529351199106378
+        Name: Patrol Speed
+        m_Value: 0
+    - rid: 1996023836465955479
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 16962381981372177666
+          m_Value1: 11969043180805945658
+        Name: Attack Cooldown
+        m_Value: 0
+    - rid: 1996023836465955788
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 6202288086271209893
+          m_Value1: 8130429734981948414
+        Name: Target
+        m_Value: {fileID: 0}
+    - rid: 1996023841204731926
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 9127726199303888920
+          m_Value1: 10410613521018175343
+        Name: Can See Target
+        m_Value: 0
+    - rid: 1996023841204732005
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 17481913594419945215
+          m_Value1: 8676698234679120198
+        Name: Distance To Target
+        m_Value: 0
+    - rid: 1996023841204732089
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1981259153017729260
+          m_Value1: 1415657075183058337
+        Name: Last Known Position
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996023841204732195
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 11653286035278999230
+          m_Value1: 12062727924048060645
+        Name: Has Last Known Position
+        m_Value: 0
+    - rid: 1996023841204732289
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 3491856871271378442
+          m_Value1: 8392961048244962525
+        Name: Target Position
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996023841545257787
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 14366452289858558192
+          m_Value1: 13584226899278301936
+        Name: Last Attack Time
+        m_Value: 0
+    - rid: 1996023841669776045
+      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 12470930147167426860
+          m_Value1: 1458041252258330616
+        Name: AttackTrigger
+        m_Value: Trigger
+    - rid: 1996023841684455487
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Animator, UnityEngine.AnimationModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 8505407787832279357
+          m_Value1: 10675863532123100739
+        Name: SelfAnimator
+        m_Value: {fileID: 0}
+    - rid: 1996023872173376413
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 16041477322899117637
+          m_Value1: 17656198853504909483
+        Name: SharedSelf
+        m_Value: {fileID: 0}
+    - rid: 1996023887766749463
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 5265313583736294182
+          m_Value1: 18242324123662491067
+        Name: WaitAtPatrolPoint
+        m_Value: 0
+    - rid: 1996023888053011399
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 302941741179668699
+          m_Value1: 17629301859342799944
+        Name: ViewAngle
+        m_Value: 0
+    - rid: 1996023888081322877
+      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7568389975664394531
+          m_Value1: 18134726262041908417
+        Name: ObstacleLayer
+        m_Value: 
+    - rid: 1996023888091021364
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7383121192563047496
+          m_Value1: 10745603339693577348
+        Name: CurrentPatrolPosition
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996023888091808499
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 14577112512809352017
+          m_Value1: 10311655989398512839
+        Name: CurrentPatrolIndex
+        m_Value: 0
+    - rid: 1996023888095478245
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 15255604034763049204
+          m_Value1: 8664291920324997974
+        Name: InvestigateTime
+        m_Value: 0
+    - rid: 1996023888113041538
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 13646541453807980097
+          m_Value1: 13504670910788073026
+        Name: IsConfigSynced
+        m_Value: 0
+    - rid: 1996023889156375444
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7858645182266478407
+          m_Value1: 16125172515430983254
+        Name: CanAttck
+        m_Value: 0
+    - rid: 1996023889380246217
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 14560687020346097730
+          m_Value1: 10643536632323917582
+        Name: CanAttackTarget
+        m_Value: 0
+    - rid: 1996023889382605573
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1793990700031949025
+          m_Value1: 7567824257330264790
+        Name: CanChaseTarget
+        m_Value: 0
+    - rid: 1996023889385489268
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 18245351409814024460
+          m_Value1: 6979936398222624819
+        Name: ShouldInvestigate
+        m_Value: 0
+    - rid: 1996023889390206998
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 8318327836538882147
+          m_Value1: 10069001422643666142
+        Name: ShouldPatrol
+        m_Value: 0
+    - rid: 1996023889410916515
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1940829744174077532
+          m_Value1: 4411290210189597405
+        Name: IsTargetInAttackRange
+        m_Value: 0
+    - rid: 1996023980330844546
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 60506736288894324
+          m_Value1: 17268390696178719335
+        Name: Is Ranged Enemy
+        m_Value: 0
+    - rid: 1996023980359156070
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 11341999562357179463
+          m_Value1: 14733777180169181748
+        Name: Is Combat Attacking
+        m_Value: 0
+    - rid: 1996023980364136669
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7734043145274483517
+          m_Value1: 11514712313840276813
+        Name: Is Combat Cooldown
+        m_Value: 0
+    - rid: 1996023980376195088
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 749125973019941443
+          m_Value1: 16702742110759045068
+        Name: Is Combat Reloading
+        m_Value: 0
+    - rid: 1996023980378555363
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 15566139474939038074
+          m_Value1: 10348881741704440075
+        Name: Current Ammo
+        m_Value: 0
+    - rid: 1996023980383011812
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 17474493963920027171
+          m_Value1: 6182122656265820267
+        Name: Magazine Size
+        m_Value: 0
+    - rid: 1996023980395331618
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 5362150807516703548
+          m_Value1: 16116858239947823522
+        Name: Has Ammo
+        m_Value: 0
+    - rid: 1996023980399001727
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 673837029134913917
+          m_Value1: 4785795585688903956
+        Name: Is Combat Ready
+        m_Value: 0
+    - rid: 1996023980413944399
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2272872522982790676
+          m_Value1: 7060480524929871088
+        Name: Reload Time
+        m_Value: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd922ae02c94c87a66e46a10a7319b9, type: 3}
+  m_Name: BB_Enemy_Shared
+  m_EditorClassIdentifier: Unity.Behavior.Authoring::Unity.Behavior.BehaviorBlackboardAuthoringAsset
+  AssetID:
+    m_Value0: 1509452577276543695
+    m_Value1: 3839991513294652489
+  m_Variables:
+  - rid: 1996023872173376147
+  - rid: 1996023836465955773
+  - rid: 1996023841204731988
+  - rid: 1996023841204731910
+  - rid: 1996023841204732269
+  - rid: 1996023841204732071
+  - rid: 1996023841204732176
+  - rid: 1996023836465955342
+  - rid: 1996023836465955364
+  - rid: 1996023836465955410
+  - rid: 1996023836465955436
+  - rid: 1996023836465955464
+  - rid: 1996023980405556089
+  - rid: 1996023841545257723
+  - rid: 1996023887727428488
+  - rid: 1996023888053011112
+  - rid: 1996023841669775956
+  - rid: 1996023841676592099
+  - rid: 1996023888081322581
+  - rid: 1996023888084730627
+  - rid: 1996023888091808185
+  - rid: 1996023888095477922
+  - rid: 1996023888109896502
+  - rid: 1996023889156375253
+  - rid: 1996023889380245848
+  - rid: 1996023889408557838
+  - rid: 1996023889382605195
+  - rid: 1996023889385488881
+  - rid: 1996023889388372618
+  - rid: 1996023980310659805
+  - rid: 1996023980336087801
+  - rid: 1996023980361253473
+  - rid: 1996023980374884741
+  - rid: 1996023980378554697
+  - rid: 1996023980383011131
+  - rid: 1996023980391661930
+  - rid: 1996023980397167032
+  m_VersionTimestamp: 639167996242297615
+  m_CommandBuffer:
+    m_Commands: []
+  m_RuntimeBlackboardAsset: {fileID: -4092707848843624528}
+  references:
+    version: 2
+    RefIds:
+    - rid: 1996023836465955342
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 856849794746283808
+          m_Value1: 7869178004641430252
+        Name: Attack Range
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023836465955364
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 4424048360125356165
+          m_Value1: 18382300720217892396
+        Name: Detect Radius
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023836465955410
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 1717500121459784381
+          m_Value1: 2472467737567483424
+        Name: Chase Speed
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023836465955436
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 1040281546411233804
+          m_Value1: 1881529351199106378
+        Name: Patrol Speed
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023836465955464
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 16962381981372177666
+          m_Value1: 11969043180805945658
+        Name: Attack Cooldown
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023836465955773
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 6202288086271209893
+          m_Value1: 8130429734981948414
+        Name: Target
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {fileID: 0}
+    - rid: 1996023841204731910
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 9127726199303888920
+          m_Value1: 10410613521018175343
+        Name: Can See Target
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023841204731988
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 17481913594419945215
+          m_Value1: 8676698234679120198
+        Name: Distance To Target
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023841204732071
+      type: {class: 'TypedVariableModel`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 1981259153017729260
+          m_Value1: 1415657075183058337
+        Name: Last Known Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996023841204732176
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 11653286035278999230
+          m_Value1: 12062727924048060645
+        Name: Has Last Known Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023841204732269
+      type: {class: 'TypedVariableModel`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 3491856871271378442
+          m_Value1: 8392961048244962525
+        Name: Target Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996023841545257723
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 14366452289858558192
+          m_Value1: 13584226899278301936
+        Name: Last Attack Time
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023841669775956
+      type: {class: 'TypedVariableModel`1[[System.String, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 12470930147167426860
+          m_Value1: 1458041252258330616
+        Name: AttackTrigger
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: Trigger
+    - rid: 1996023841676592099
+      type: {class: 'TypedVariableModel`1[[UnityEngine.Animator, UnityEngine.AnimationModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 8505407787832279357
+          m_Value1: 10675863532123100739
+        Name: SelfAnimator
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {fileID: 0}
+    - rid: 1996023872173376147
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 16041477322899117637
+          m_Value1: 17656198853504909483
+        Name: SharedSelf
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {fileID: 0}
+    - rid: 1996023887727428488
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 5265313583736294182
+          m_Value1: 18242324123662491067
+        Name: WaitAtPatrolPoint
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023888053011112
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 302941741179668699
+          m_Value1: 17629301859342799944
+        Name: ViewAngle
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023888081322581
+      type: {class: 'TypedVariableModel`1[[System.String, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7568389975664394531
+          m_Value1: 18134726262041908417
+        Name: ObstacleLayer
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 
+    - rid: 1996023888084730627
+      type: {class: 'TypedVariableModel`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7383121192563047496
+          m_Value1: 10745603339693577348
+        Name: CurrentPatrolPosition
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996023888091808185
+      type: {class: 'TypedVariableModel`1[[System.Int32, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 14577112512809352017
+          m_Value1: 10311655989398512839
+        Name: CurrentPatrolIndex
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023888095477922
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 15255604034763049204
+          m_Value1: 8664291920324997974
+        Name: InvestigateTime
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023888109896502
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 13646541453807980097
+          m_Value1: 13504670910788073026
+        Name: IsConfigSynced
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023889156375253
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7858645182266478407
+          m_Value1: 16125172515430983254
+        Name: CanAttck
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023889380245848
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 14560687020346097730
+          m_Value1: 10643536632323917582
+        Name: CanAttackTarget
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023889382605195
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 1793990700031949025
+          m_Value1: 7567824257330264790
+        Name: CanChaseTarget
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023889385488881
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 18245351409814024460
+          m_Value1: 6979936398222624819
+        Name: ShouldInvestigate
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023889388372618
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 8318327836538882147
+          m_Value1: 10069001422643666142
+        Name: ShouldPatrol
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023889408557838
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 1940829744174077532
+          m_Value1: 4411290210189597405
+        Name: IsTargetInAttackRange
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980310659805
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 60506736288894324
+          m_Value1: 17268390696178719335
+        Name: Is Ranged Enemy
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980336087801
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 11341999562357179463
+          m_Value1: 14733777180169181748
+        Name: Is Combat Attacking
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980361253473
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7734043145274483517
+          m_Value1: 11514712313840276813
+        Name: Is Combat Cooldown
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980374884741
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 749125973019941443
+          m_Value1: 16702742110759045068
+        Name: Is Combat Reloading
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980378554697
+      type: {class: 'TypedVariableModel`1[[System.Int32, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 15566139474939038074
+          m_Value1: 10348881741704440075
+        Name: Current Ammo
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980383011131
+      type: {class: 'TypedVariableModel`1[[System.Int32, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 17474493963920027171
+          m_Value1: 6182122656265820267
+        Name: Magazine Size
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980391661930
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 5362150807516703548
+          m_Value1: 16116858239947823522
+        Name: Has Ammo
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980397167032
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 673837029134913917
+          m_Value1: 4785795585688903956
+        Name: Is Combat Ready
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996023980405556089
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 2272872522982790676
+          m_Value1: 7060480524929871088
+        Name: Reload Time
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
