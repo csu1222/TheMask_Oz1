@@ -21,4 +21,7 @@ MonoBehaviour:
   bulletPrefab: {fileID: 1140417176348340690, guid: cbfa4022ae19e0d41aaead24070d6f3f, type: 3}
   magSize: 20
   defaultTotalAmmo: 60
-  reloadTime: 2
+  reloadTime: 3
+  fireSound: {fileID: 8300000, guid: ae3b566bbf64aae49b21abcfb594180c, type: 3}
+  reloadSound: {fileID: 8300000, guid: c89bbeb0d7cab044c8acf438b2991082, type: 3}
+  emptyMagSound: {fileID: 8300000, guid: 2f95a652f9c5b0c4ea6ab6876308b47a, type: 3}

@@ -113,18 +113,6 @@ public class EnemyAIConsoleMonitor : MonoBehaviour
 
         Debug.Log($"[EnemyAI][{GetOwnerName(owner)}] {actionName} | {detail}");
     }
-    public static void LogCombat(GameObject owner, string phase, string detail, bool important = false)
-    {
-        EnemyAIConsoleMonitor monitor = Resolve(owner);
-
-        if (monitor != null)
-        {
-            monitor.ReportCombat(phase, detail, important);
-            return;
-        }
-
-        Debug.Log($"[EnemyAI][{GetOwnerName(owner)}] Combat {phase} | {detail}");
-    }
 
     public static void LogFailure(GameObject owner, string actionName, string reason)
     {
@@ -409,5 +397,17 @@ public class EnemyAIConsoleMonitor : MonoBehaviour
 
         lastLogTimeByKey[key] = Time.time;
         return true;
+    }
+    public static void LogCombat(GameObject owner, string phase, string detail, bool important = false)
+    {
+        EnemyAIConsoleMonitor monitor = Resolve(owner);
+
+        if (monitor != null)
+        {
+            monitor.ReportCombat(phase, detail, important);
+            return;
+        }
+
+        Debug.Log($"[EnemyAI][{GetOwnerName(owner)}] Combat {phase} | {detail}");
     }
 }

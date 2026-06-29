@@ -1,10 +1,10 @@
 ﻿<Solution>
   <Project Path="Unity.PlasticSCM.Editor.csproj" />
-  <Project Path="LineworkLite.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="LineworkLite.csproj" />
   <Project Path="LineworkLite.Editor.csproj" />
-  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="AmazingAssets.RenderMonster.Editor.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="AmazingAssets.RenderMonster.csproj" />
   <Project Path="Unity.CollabProxy.Editor.csproj" />
   <Project Path="Unity.PlasticSCM.Editor.Entities.csproj" />

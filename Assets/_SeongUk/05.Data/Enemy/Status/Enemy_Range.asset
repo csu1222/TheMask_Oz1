@@ -18,9 +18,10 @@ MonoBehaviour:
   maxHp: 150
   attackDamage: 15
   deffence: 0
-  isRange: 1
   attackRange: 20
   magazineSize: 20
-  attackInterval: 0.3
+  attackInterval: 1.5
   reloadTime: 1.5
+  attackStopDistanceRate: 0.85
   meshPrefab: {fileID: 0}
+  projectilePrefab: {fileID: 0}

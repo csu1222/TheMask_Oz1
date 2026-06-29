@@ -19,8 +19,9 @@ MonoBehaviour:
   itemIcon: {fileID: 21300000, guid: 2dd6abe1d04829643bc5c2437cf40df9, type: 3}
   canPickUp: 1
   canUse: 0
-  canStack: 0
-  maxStackCount: 99
+  canStack: 1
+  maxStackCount: 3
+  currentCount: 1
   canSell: 1
   effects:
   - effectType: 3

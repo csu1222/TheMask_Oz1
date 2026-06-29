@@ -1,0 +1,567 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd922ae02c94c87a66e46a10a7319b9, type: 3}
+  m_Name: BB_CCTV
+  m_EditorClassIdentifier: Unity.Behavior.Authoring::Unity.Behavior.BehaviorBlackboardAuthoringAsset
+  AssetID:
+    m_Value0: 16431258984649913062
+    m_Value1: 6632494425465915017
+  m_Variables:
+  - rid: 1996024062611292468
+  - rid: 1996024062611292480
+  - rid: 1996024062611292765
+  - rid: 1996024062611292795
+  - rid: 1996024062611292857
+  - rid: 1996024062611292923
+  - rid: 1996024062611292976
+  - rid: 1996024062611293032
+  - rid: 1996024062611293091
+  - rid: 1996024062611293153
+  - rid: 1996024064091619362
+  - rid: 1996024064091619430
+  - rid: 1996024064091619501
+  - rid: 1996024064091619575
+  - rid: 1996024064091619964
+  - rid: 1996024064091620018
+  - rid: 1996024064091620074
+  - rid: 1996024064091620132
+  - rid: 1996024064091620192
+  - rid: 1996024064317325766
+  - rid: 1996024064317325921
+  - rid: 1996024064317326040
+  - rid: 1996024065831207478
+  - rid: 1996024067518365871
+  - rid: 1996024067833201159
+  - rid: 1996024067833201406
+  m_VersionTimestamp: 639171331693822593
+  m_CommandBuffer:
+    m_Commands: []
+  m_RuntimeBlackboardAsset: {fileID: 8987480574870061053}
+  references:
+    version: 2
+    RefIds:
+    - rid: 1996024062611292468
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 13988642692605906106
+          m_Value1: 14232087696899281335
+        Name: ShardSelf
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {fileID: 0}
+    - rid: 1996024062611292480
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 6702259625810976711
+          m_Value1: 1660337570636237304
+        Name: Target
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {fileID: 0}
+    - rid: 1996024062611292765
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7345822425807253137
+          m_Value1: 13425484652447439851
+        Name: Max Yaw Angle
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024062611292795
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 10344000701399082856
+          m_Value1: 10719856640834232509
+        Name: Use Pitch Rotation
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024062611292857
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 17225449009847997283
+          m_Value1: 10355633690673169409
+        Name: Max Pitch Up Angle
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024062611292923
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7384176074959977472
+          m_Value1: 3905478624784677195
+        Name: Max Pitch Down Angle
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024062611292976
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 15183042586104818967
+          m_Value1: 15309689972187363409
+        Name: Scan Rotate Speed
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024062611293032
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 1833347615806704186
+          m_Value1: 12652158163162806065
+        Name: Tracking Rotate Speed
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024062611293091
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7858365346713481251
+          m_Value1: 4442115643366884222
+        Name: Sphere Cast Distance
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024062611293153
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 3582983818403944905
+          m_Value1: 11521077822040572511
+        Name: Sphere Cast Radius
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064091619362
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 5783456416785171332
+          m_Value1: 7725979103761073947
+        Name: Lost Target Grace Time
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064091619430
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 15958674717141384963
+          m_Value1: 14446099557970325905
+        Name: Alarm Report Interval
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064091619501
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 10959727285525780867
+          m_Value1: 17817172431595840997
+        Name: Look Point Angle Tolerance
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064091619575
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 4596600293597720898
+          m_Value1: 6185996169428358126
+        Name: Wait At Look Point
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064091619964
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 8271753095914319720
+          m_Value1: 11672804253051695739
+        Name: Can See Target
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064091620018
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 13000277140670290799
+          m_Value1: 12631118126829556453
+        Name: Distance To Target
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064091620074
+      type: {class: 'TypedVariableModel`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 2242495962288560781
+          m_Value1: 16465498391012231374
+        Name: Target Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996024064091620132
+      type: {class: 'TypedVariableModel`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 11846508783232360051
+          m_Value1: 13230207191238744253
+        Name: Last Known Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996024064091620192
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 14255829889059108311
+          m_Value1: 3802119691316781497
+        Name: Has Last Known Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064317325766
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 9813043164945152497
+          m_Value1: 18200326194106692613
+        Name: Should Track Target
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064317325921
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 14872988581234340046
+          m_Value1: 18239046875583799665
+        Name: Should Investigate
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024064317326040
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 6616743805094130302
+          m_Value1: 10257277651765537341
+        Name: Should Patrol Rotation
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024065831207478
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 4824011908813875458
+          m_Value1: 7900750283603932064
+        Name: Last Seen Time
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024067518365871
+      type: {class: 'TypedVariableModel`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7386438059157166953
+          m_Value1: 15439074510122139044
+        Name: Has Recent Last Known Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024067833201159
+      type: {class: 'TypedVariableModel`1[[System.Int32, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 10650723146881400875
+          m_Value1: 9078042797404395083
+        Name: Current Look Point Index
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 0
+    - rid: 1996024067833201406
+      type: {class: 'TypedVariableModel`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 3670281987512247633
+          m_Value1: 5002305656960669739
+        Name: Current Look Point Position
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {x: 0, y: 0, z: 0}
+--- !u!114 &8987480574870061053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c02bb70996b49eba31d0c206e28da24, type: 3}
+  m_Name: BB_CCTV
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.RuntimeBlackboardAsset
+  VersionTimestamp: 639171331693822593
+  AssetID:
+    m_Value0: 16431258984649913062
+    m_Value1: 6632494425465915017
+  m_Blackboard:
+    m_Variables:
+    - rid: 1996024062611292469
+    - rid: 1996024062611292481
+    - rid: 1996024062611292766
+    - rid: 1996024062611292796
+    - rid: 1996024062611292858
+    - rid: 1996024062611292924
+    - rid: 1996024062611292977
+    - rid: 1996024062611293033
+    - rid: 1996024062611293092
+    - rid: 1996024062611293154
+    - rid: 1996024064091619363
+    - rid: 1996024064091619431
+    - rid: 1996024064091619502
+    - rid: 1996024064091619576
+    - rid: 1996024064091619965
+    - rid: 1996024064091620019
+    - rid: 1996024064091620075
+    - rid: 1996024064091620133
+    - rid: 1996024064091620193
+    - rid: 1996024064317325767
+    - rid: 1996024064317325922
+    - rid: 1996024064317326041
+    - rid: 1996024065831207479
+    - rid: 1996024067518365872
+    - rid: 1996024067833201160
+    - rid: 1996024067833201407
+  m_SharedBlackboardVariableGuids: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1996024062611292469
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 13988642692605906106
+          m_Value1: 14232087696899281335
+        Name: ShardSelf
+        m_Value: {fileID: 0}
+    - rid: 1996024062611292481
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 6702259625810976711
+          m_Value1: 1660337570636237304
+        Name: Target
+        m_Value: {fileID: 0}
+    - rid: 1996024062611292766
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7345822425807253137
+          m_Value1: 13425484652447439851
+        Name: Max Yaw Angle
+        m_Value: 0
+    - rid: 1996024062611292796
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 10344000701399082856
+          m_Value1: 10719856640834232509
+        Name: Use Pitch Rotation
+        m_Value: 0
+    - rid: 1996024062611292858
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 17225449009847997283
+          m_Value1: 10355633690673169409
+        Name: Max Pitch Up Angle
+        m_Value: 0
+    - rid: 1996024062611292924
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7384176074959977472
+          m_Value1: 3905478624784677195
+        Name: Max Pitch Down Angle
+        m_Value: 0
+    - rid: 1996024062611292977
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 15183042586104818967
+          m_Value1: 15309689972187363409
+        Name: Scan Rotate Speed
+        m_Value: 0
+    - rid: 1996024062611293033
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1833347615806704186
+          m_Value1: 12652158163162806065
+        Name: Tracking Rotate Speed
+        m_Value: 0
+    - rid: 1996024062611293092
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7858365346713481251
+          m_Value1: 4442115643366884222
+        Name: Sphere Cast Distance
+        m_Value: 0
+    - rid: 1996024062611293154
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 3582983818403944905
+          m_Value1: 11521077822040572511
+        Name: Sphere Cast Radius
+        m_Value: 0
+    - rid: 1996024064091619363
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 5783456416785171332
+          m_Value1: 7725979103761073947
+        Name: Lost Target Grace Time
+        m_Value: 0
+    - rid: 1996024064091619431
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 15958674717141384963
+          m_Value1: 14446099557970325905
+        Name: Alarm Report Interval
+        m_Value: 0
+    - rid: 1996024064091619502
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 10959727285525780867
+          m_Value1: 17817172431595840997
+        Name: Look Point Angle Tolerance
+        m_Value: 0
+    - rid: 1996024064091619576
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 4596600293597720898
+          m_Value1: 6185996169428358126
+        Name: Wait At Look Point
+        m_Value: 0
+    - rid: 1996024064091619965
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 8271753095914319720
+          m_Value1: 11672804253051695739
+        Name: Can See Target
+        m_Value: 0
+    - rid: 1996024064091620019
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 13000277140670290799
+          m_Value1: 12631118126829556453
+        Name: Distance To Target
+        m_Value: 0
+    - rid: 1996024064091620075
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2242495962288560781
+          m_Value1: 16465498391012231374
+        Name: Target Position
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996024064091620133
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 11846508783232360051
+          m_Value1: 13230207191238744253
+        Name: Last Known Position
+        m_Value: {x: 0, y: 0, z: 0}
+    - rid: 1996024064091620193
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 14255829889059108311
+          m_Value1: 3802119691316781497
+        Name: Has Last Known Position
+        m_Value: 0
+    - rid: 1996024064317325767
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 9813043164945152497
+          m_Value1: 18200326194106692613
+        Name: Should Track Target
+        m_Value: 0
+    - rid: 1996024064317325922
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 14872988581234340046
+          m_Value1: 18239046875583799665
+        Name: Should Investigate
+        m_Value: 0
+    - rid: 1996024064317326041
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 6616743805094130302
+          m_Value1: 10257277651765537341
+        Name: Should Patrol Rotation
+        m_Value: 0
+    - rid: 1996024065831207479
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 4824011908813875458
+          m_Value1: 7900750283603932064
+        Name: Last Seen Time
+        m_Value: 0
+    - rid: 1996024067518365872
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7386438059157166953
+          m_Value1: 15439074510122139044
+        Name: Has Recent Last Known Position
+        m_Value: 0
+    - rid: 1996024067833201160
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 10650723146881400875
+          m_Value1: 9078042797404395083
+        Name: Current Look Point Index
+        m_Value: 0
+    - rid: 1996024067833201407
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Vector3, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 3670281987512247633
+          m_Value1: 5002305656960669739
+        Name: Current Look Point Position
+        m_Value: {x: 0, y: 0, z: 0}

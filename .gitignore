@@ -73,3 +73,16 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Plastic SCM / Unity Version Control workspace metadata
+.plastic/
+ignore.conf
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Blender backup files
+*.blend1
+*.blend1.meta

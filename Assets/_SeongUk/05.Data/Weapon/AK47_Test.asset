@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35c80e20bc31a2540819612581d4928c, type: 3}
+  m_Name: AK47_Test
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: Ak-47
+  weaponPrefab: {fileID: 5301103716844913498, guid: c31a385f00186c24188eaf99bd1a60db, type: 3}
+  fireRate: 0.2
+  maxDistance: 100
+  damage: 40
+  aimWalkSpeed: 2.5
+  bulletPrefab: {fileID: 1140417176348340690, guid: df3c930f9bbb676449e8b3eb3e91059c, type: 3}
+  magSize: 20
+  defaultTotalAmmo: 60
+  reloadTime: 3
+  fireSound: {fileID: 8300000, guid: ae3b566bbf64aae49b21abcfb594180c, type: 3}
+  reloadSound: {fileID: 8300000, guid: c89bbeb0d7cab044c8acf438b2991082, type: 3}
+  emptyMagSound: {fileID: 8300000, guid: 2f95a652f9c5b0c4ea6ab6876308b47a, type: 3}

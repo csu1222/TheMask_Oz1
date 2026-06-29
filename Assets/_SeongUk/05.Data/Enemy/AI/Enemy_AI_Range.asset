@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f5d87b23c0b9e143ac2654083c6434e, type: 3}
   m_Name: Enemy_AI_Range
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAIConfig
-  patrolSpeed: 1.8
-  chaseSpeed: 3.8
+  patrolSpeed: 3.5
+  chaseSpeed: 4.8
   rotationSpeed: 720
   detectRadius: 10
   viewAngle: 120
@@ -24,6 +24,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 1
   attackRange: 8
-  attackCooldown: 0.7
+  attackCooldown: 1.5
   attackStopDistanceRate: 0.85
   waitAtPatrolPoint: 1
+  investigateTime: 1
