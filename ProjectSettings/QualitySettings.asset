@@ -62,9 +62,4 @@ QualitySettings:
     - Android
     - iPhone
   m_TextureMipmapLimitGroupNames: []
-  m_PerPlatformDefaultQuality:
-    Nintendo Switch 2: 0
-    Server: 0
-    Standalone: 0
-    VisionOS: 0
-    Windows Store Apps: 0
+  m_PerPlatformDefaultQuality: {}
